@@ -1,0 +1,29 @@
+{
+  "name": "ecotips",
+  "version": "1.0.0",
+  "description": "Plataforma de sostenibilidad EcoTips - ODS 12",
+  "main": "server/src/index.js",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/src/index.js",
+    "client": "npm start --prefix client",
+    "build": "npm run build --prefix client",
+    "test": "echo \"No hay pruebas aún\" && exit 0",
+    "lint": "eslint . --ext .js,.jsx"
+  },
+  "keywords": ["sostenibilidad", "ODS12", "ecotips"],
+  "author": "Equipo EcoTips",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^8.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^7.6.3"
+  },
+  "devDependencies": {
+    "eslint": "^8.53.0",
+    "nodemon": "^3.0.1"
+  }
+}
